@@ -8,6 +8,7 @@
     "default_icon": "./images/otf-logo.png"
   },
   "permissions": [
+    "identity",
     "activeTab",
     "storage",
     "notifications",
@@ -59,5 +60,12 @@
       ],
       "run_at": "document_idle"
     }
-  ]
+  ],
+  "oauth2": {
+    "client_id": "854110946778-h8e8h5bnds8urdolnfir7q0o5lbp3ea6.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/calendar.events"
+    ]
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAu2Qh3CatSLgJII8XMcDwzsAaxnZeEI16c5tVezkqxylyOJ3vZ0kmdwdZS5g7YMp8cT7BfsepDZjus4rlT2s1jRROSh+GKEmZ4V1GejWvmzGmfBw/kWGMI3T1VELNvoDhajRxs1NtDIgRe0sr+Wp4NUlUv+upHI5PN+AIGUO6PPX6yrdBjwdQORIzFYJuq73G+kHrrZ8Rhl7bRCi3IhRXeterm/q3QOM5/maT/SKffH3Q8/R1cS7rteh3zoWHpp/vf6AD8GAfisNvXTbIL9L5Oo8zKxqbs6JTiG0/M875g2fb5lT3ah5ydmO5QtAIzZ/KHXyrjHhi+n/0i8HWF52zJQIDAQAB"
 }

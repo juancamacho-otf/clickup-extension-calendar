@@ -8,7 +8,8 @@ import {
   toQaButton,
   hublFixerBtn,
   goThemeUploader,
-  goTaskManager
+  goTaskManager,
+  calendarBtn
 }from './domElements.js';
 
 import {
@@ -64,4 +65,14 @@ goSettings.addEventListener('click', goToSettings);
 // Task Manager
 !!goTaskManager && goTaskManager.addEventListener('click', ()=>{
   goToPage({ path: "windows/taskManager.html" });
+});
+
+// Calendar Popup
+!!calendarBtn && calendarBtn.addEventListener('click', () => {
+  chrome.windows.create({
+    url: 'https://calendar.google.com/calendar/u/0/r',
+    type: 'popup',
+    width: 1000,
+    height: 700
+  });
 });

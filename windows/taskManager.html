@@ -19,6 +19,7 @@
       <div class="clickup-extension__task-manager-buttons">
         <button title="Hubl Fixer" class="clickup-extension__hubl-fixer button--secondary">Hubl Fixer</button>
         <button title="Hubl Fixer" class="clickup-extension__theme-uploader button--secondary">Theme Uploader</button>
+        <button type="button" class="button--secondary clickup-extension__calendar-btn">Calendar</button>
         <div class="clickup-extension__task-manager-refresh" title="Refresh Tasks">
           <i class="fa-solid fa-rotate clickup-extension__task-manager-refresh-icon"></i>
           <spasn class="clickup-extension__task-manager-refresh-text">Refresh</span>
@@ -28,7 +29,7 @@
     
     <header class="clickup-extension__spaces">
       <button class="button--secondary clickup-extension__qa-assigned-btn" data-type="tasks-to-pm">PM Assigned</button>
-      <button class="button--secondary clickup-extension__qa-assigned-btn" data-type="tasks-to-qa">QA Assigned</button>
+      <button class="button--secondary clickup-extension__qa-assigned-btn" data-type="tasks-to-qa-v2">QA Assigned V2</button>
       <button class="button--secondary clickup-extension__implementor-btn active" data-type="tasks-implentor">Implementor</button>
     </header>
     <section class="clickup-extension__user-auth-data">
@@ -173,19 +174,6 @@
         </div>
     </section> 
 
-    <!-- QA TASKS hide -->
-    <section class="clickup-extension__content hide tasks-to-qa">
-      <div class="clickup-extension--to-qa-spinner">
-        <img src="../images/spinner.gif" alt="spiner">
-      </div>
-      <header class="clickup-extension__counter-tasks to-qa">
-        <!-- Counter Tasks -->
-      </header>
-      <div class="clickup-extension__tasks-toQa-container">
-        <!-- First Task -->
-      </div>
-    </section>
-
     <!-- PM TASKS hide -->
     <section class="clickup-extension__content hide tasks-to-pm">
       <div class="clickup-extension--to-pm-spinner">
@@ -195,6 +183,19 @@
         <!-- Counter Tasks -->
       </header>
       <div class="clickup-extension__tasks-toPm-container">
+        <!-- First Task -->
+      </div>
+    </section>
+
+    <!-- QA v2 TASKS -->
+    <section class="clickup-extension__content hide tasks-to-qa-v2">
+      <div class="clickup-extension--to-qa-v2-spinner">
+        <img src="../images/spinner.gif" alt="spiner">
+      </div>
+      <header class="clickup-extension__counter-tasks to-qa-v2">
+        <!-- Counter Tasks -->
+      </header>
+      <div class="clickup-extension__tasks-to-qa-v2-container">
         <!-- First Task -->
       </div>
     </section>

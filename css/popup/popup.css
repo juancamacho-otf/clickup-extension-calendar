@@ -6,3 +6,7 @@
 
 /******* Tasks *******/
 @import "./tasks.css";
+.clickup-extension__calendar-btn {
+  background-color: #0078d4 !important;
+  color: #fff !important;
+}

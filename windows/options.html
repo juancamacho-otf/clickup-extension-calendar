@@ -31,6 +31,25 @@
         </label>
         </section>
 
+    <section class="clickup-settings__notifications">
+      <h1 class="clickup-settings__title">Work Schedule</h1>
+      <div class="clickup-extension--border"></div>
+      <div class="clickup-settings__sound-container">
+        <p>Start Time (7 to 10 AM):</p>
+        <input type="number" id="startTime" name="startTime" min="7" max="10" value="8" class="clickup-settings__input-time">
+      </div>
+      <div class="clickup-settings__sound-container">
+        <p>Work Hours per Day:</p>
+        <input type="number" id="workHours" name="workHours" min="1" max="12" value="8" class="clickup-settings__input-time">
+      </div>
+      <div class="clickup-settings__sound-container">
+        <p>Block Duration:</p>
+        <select id="calendarBlockDuration" class="clickup-settings__input-time" style="width: auto; padding: 5px;">
+          <option value="30">30 Minutes</option>
+          <option value="60" selected>1 Hour</option>
+        </select>
+      </div>
+    </section>
         <h1 class="clickup-settings__title">Account Settings</h1>
         <div class="clickup-extension--border"></div>
         <!-- User Data -->
@@ -73,6 +92,20 @@
             <div class="clickup-settings__teams"></div>
           </div>
         </section>
+    <!-- Calendar Integration -->
+    <section class="clickup-settings__notifications">
+      <h1 class="clickup-settings__title">Calendar Integration</h1>
+      <div class="clickup-extension--border"></div>
+      <div class="clickup-settings__sound-container">
+        <p>Connected to Google Calendar</p>
+        <input type="checkbox" id="calendar-connected" class="clickup-settings__calendar-connected" disabled>
+        <button id="connect-calendar" class="button--primary" style="margin-left: 10px;">Connect</button>
+        <a href="https://calendar.google.com" target="_blank" class="button--primary" style="margin-left: 10px; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; height: 38px; padding: 0 15px;">View Calendar</a>
+      </div>
+      <div id="calendar-preview" style="margin-top: 15px; padding: 10px; border-radius: 8px; background: rgba(255,255,255,0.1); font-size: 0.9em; display: none;">
+        <p style="margin: 0;"><i class="fa-solid fa-clock"></i> <strong>Next available slot:</strong> <span id="next-slot-value">Loading...</span></p>
+      </div>
+    </section>
       </section>
     </main>
     <script defer type="module" src="../settings.js"></script>

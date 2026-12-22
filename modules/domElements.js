@@ -14,6 +14,7 @@ const goSettings = document.querySelector('.clickup-extension__go-settings');
 const authMessage = document.querySelector('.clickup-extension__auth-message');
 const goThemeUploader = document.querySelector('.clickup-extension__theme-uploader');
 const goTaskManager = document.querySelector('.clickup-extension__task-manager');
+const calendarBtn = document.querySelector('.clickup-extension__calendar-btn');
 
 // Tasks
 const tasksContainer = document.querySelector('.clickup-extension__tasks-container');
@@ -23,13 +24,13 @@ const implementorSpinner = document.querySelector('.clickup-extension--implement
 
 // Tasks to QA
 const tasksToQaContainer = document.querySelector('.clickup-extension__tasks-toQa-container');
-const toQaButton = document.querySelectorAll('.clickup-extension__spaces > button');
+const toQaButton = document.querySelectorAll('.clickup-extension__spaces > button[data-type]');
 const countTasksToQaContainer = document.querySelector('.clickup-extension__counter-tasks.to-qa');
 const toQaSpinner = document.querySelector('.clickup-extension--to-qa-spinner');
 
 // Tasks to QA V2
 const tasksToQaV2Container = document.querySelector('.clickup-extension__tasks-to-qa-v2-container');
-const toQaV2Button = document.querySelectorAll('.clickup-extension__spaces > button');
+const toQaV2Button = document.querySelectorAll('.clickup-extension__spaces > button[data-type]');
 const countTasksToQaV2Container = document.querySelector('.clickup-extension__counter-tasks.to-qa-v2');
 const toQaV2Spinner = document.querySelector('.clickup-extension--to-qa-v2-spinner');
 
@@ -68,5 +69,6 @@ export {
   countTasksToQaV2Container,
   toQaV2Spinner,
   mainContainer,
-  goTaskManager
+  goTaskManager,
+  calendarBtn
 };
